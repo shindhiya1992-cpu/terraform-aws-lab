@@ -1,0 +1,12 @@
+# Local .terraform directory
+.terraform/
+
+# Terraform state files
+*.tfstate
+*.tfstate.backup
+
+# Sensitive Variable files
+*.tfvars
+
+# Any local PEM keys
+*.pem
